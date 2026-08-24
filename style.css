@@ -1,0 +1,23 @@
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s;
+    text-align: center;
+    margin-top: 10rem;
+    font-family: sans-serif;
+}
+
+body.dark {
+    background-color: #222;
+    color: white;
+}
+
+button {
+    padding: 0.8rem 2.8rem;
+    font-size: 1.1rem;
+    margin-top: 3rem;
+}
+
+h1 {
+    font-size: 3rem;
+}
